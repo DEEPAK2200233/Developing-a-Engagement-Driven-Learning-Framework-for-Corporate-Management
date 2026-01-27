@@ -68,16 +68,6 @@ For Each Corporate Role:
 
    The Case consist of Case Study Questions in which Interpretation Skills and Strategic Thinking Skills needed for the corporate role is tested from the employee and trainee.
 
-## Architecture Diagram
-
-<img width="1200" height="765" alt="image" src="https://github.com/user-attachments/assets/7a14ca82-06e1-468d-b05f-17627126c167" />
-
-## Output
-
-<img width="752" height="259" alt="image" src="https://github.com/user-attachments/assets/9b069ec7-cff9-4e29-b0ed-057ade5f0734" />
-
-<img width="540" height="529" alt="image" src="https://github.com/user-attachments/assets/682baba2-81ad-4bcc-b384-ee943319a879" />
-
 ## Results
 
 1. Innovative way of Transformation on training framework
